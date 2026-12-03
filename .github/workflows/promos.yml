@@ -2,8 +2,8 @@ name: Promos Warhammer
 
 on:
   schedule:
-    # 4 fois par jour (heures UTC)
-    - cron: "17 5,11,15,19 * * *"
+    # 2 fois par jour : 7 h 23 et 18 h 23 (heure de Paris en hiver)
+    - cron: "23 6,17 * * *"
   workflow_dispatch:
 
 permissions:
