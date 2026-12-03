@@ -1,214 +1,338 @@
 {
-  "items": {
-    "clic29-9174": {
-      "first_seen": "2026-12-03T14:46:27+00:00",
-      "guid": "clic29-9174",
-      "link": "https://clic29-hobby.fr/rois-des-tombes/9174-arcane-journal-the-doom-of-lord-carrard-anglais.html",
-      "percent": 10,
-      "price": 20.25,
-      "regular": 22.5,
-      "shop": "Clic29 Hobby",
-      "source_image": "https://clic29-hobby.fr/26480-large_default/arcane-journal-the-doom-of-lord-carrard-anglais.jpg",
-      "title": "Arcane Journal - The Doom Of Lord Carrard (Anglais)"
+  "first_seen": {
+    "clic29-8414": "2026-12-03T15:00:58+00:00",
+    "clic29-8445": "2026-12-03T15:00:59+00:00",
+    "clic29-8496": "2026-12-03T15:01:00+00:00",
+    "clic29-8497": "2026-12-03T15:01:01+00:00",
+    "clic29-8498": "2026-12-03T15:01:02+00:00",
+    "clic29-8499": "2026-12-03T15:01:03+00:00",
+    "clic29-8500": "2026-12-03T15:01:04+00:00",
+    "clic29-8501": "2026-12-03T15:01:05+00:00",
+    "clic29-8502": "2026-12-03T15:01:06+00:00",
+    "clic29-8503": "2026-12-03T15:01:07+00:00",
+    "clic29-8504": "2026-12-03T15:01:08+00:00",
+    "clic29-8505": "2026-12-03T15:01:09+00:00",
+    "clic29-8506": "2026-12-03T15:01:10+00:00",
+    "clic29-8507": "2026-12-03T15:01:11+00:00",
+    "clic29-8521": "2026-12-03T15:01:12+00:00",
+    "clic29-8524": "2026-12-03T15:01:13+00:00",
+    "clic29-8525": "2026-12-03T15:01:14+00:00",
+    "clic29-8526": "2026-12-03T15:01:15+00:00",
+    "clic29-8527": "2026-12-03T15:01:16+00:00",
+    "clic29-8529": "2026-12-03T15:01:17+00:00",
+    "clic29-8535": "2026-12-03T15:01:18+00:00",
+    "clic29-8536": "2026-12-03T15:01:19+00:00",
+    "clic29-8537": "2026-12-03T15:01:20+00:00",
+    "clic29-9140": "2026-12-03T15:01:21+00:00",
+    "clic29-9141": "2026-12-03T15:01:22+00:00",
+    "clic29-9142": "2026-12-03T15:01:23+00:00",
+    "clic29-9143": "2026-12-03T15:01:24+00:00",
+    "clic29-9144": "2026-12-03T15:01:25+00:00",
+    "clic29-9145": "2026-12-03T15:01:26+00:00",
+    "clic29-9146": "2026-12-03T15:01:27+00:00"
+  },
+  "items": [
+    {
+      "first_seen": "2026-12-03T15:01:27+00:00",
+      "guid": "clic29-9146",
+      "id": 9146,
+      "link": "https://clic29-hobby.fr/necrons/9146-battleforces-disciples-du-nekrosor-necrons.html",
+      "price": 164.8,
+      "regular": 206.0,
+      "source_image": "https://clic29-hobby.fr/26402-large_default/battleforces-disciples-du-nekrosor-necrons.jpg",
+      "title": "Battleforces - Disciples du Nékrosor - Nécrons"
     },
-    "clic29-9175": {
-      "first_seen": "2026-12-03T14:46:28+00:00",
-      "guid": "clic29-9175",
-      "link": "https://clic29-hobby.fr/rois-des-tombes/9175-cavaliers-squelettes-rois-des-tombes.html",
-      "percent": 20,
-      "price": 59.2,
-      "regular": 74.0,
-      "shop": "Clic29 Hobby",
-      "source_image": "https://clic29-hobby.fr/26544-large_default/cavaliers-squelettes-rois-des-tombes.jpg",
-      "title": "Cavaliers Squelettes - Rois des Tombes"
+    {
+      "first_seen": "2026-12-03T15:01:26+00:00",
+      "guid": "clic29-9145",
+      "id": 9145,
+      "link": "https://clic29-hobby.fr/orks/9145-battleforces-blitzbande-blindee-orks.html",
+      "price": 164.8,
+      "regular": 206.0,
+      "source_image": "https://clic29-hobby.fr/26399-large_default/battleforces-blitzbande-blindee-orks.jpg",
+      "title": "Battleforces - Blitzbande Blindée - Orks"
     },
-    "clic29-9176": {
-      "first_seen": "2026-12-03T14:46:29+00:00",
-      "guid": "clic29-9176",
-      "link": "https://clic29-hobby.fr/rois-des-tombes/9176-guerriers-squelettes-rois-des-tombes-.html",
-      "percent": 20,
-      "price": 59.2,
-      "regular": 74.0,
-      "shop": "Clic29 Hobby",
-      "source_image": "https://clic29-hobby.fr/26546-large_default/guerriers-squelettes-rois-des-tombes-.jpg",
-      "title": "Guerriers Squelettes - Rois des Tombes"
+    {
+      "first_seen": "2026-12-03T15:01:25+00:00",
+      "guid": "clic29-9144",
+      "id": 9144,
+      "link": "https://clic29-hobby.fr/chaos-space-marines/9144-battleforces-culte-de-la-destruction-chaos-space-marines.html",
+      "price": 164.8,
+      "regular": 206.0,
+      "source_image": "https://clic29-hobby.fr/26394-large_default/battleforces-culte-de-la-destruction-chaos-space-marines.jpg",
+      "title": "Battleforces - Culte de la Destruction - Chaos Space Marines"
     },
-    "clic29-9177": {
-      "first_seen": "2026-12-03T14:46:30+00:00",
-      "guid": "clic29-9177",
-      "link": "https://clic29-hobby.fr/rois-des-tombes/9177-archers-squelettes-rois-des-tombes-.html",
-      "percent": 20,
-      "price": 59.2,
-      "regular": 74.0,
-      "shop": "Clic29 Hobby",
-      "source_image": "https://clic29-hobby.fr/26543-large_default/archers-squelettes-rois-des-tombes-.jpg",
-      "title": "Archers Squelettes - Rois des Tombes"
+    {
+      "first_seen": "2026-12-03T15:01:24+00:00",
+      "guid": "clic29-9143",
+      "id": 9143,
+      "link": "https://clic29-hobby.fr/imperial-knights/9143-battleforces-lance-de-traque-infernale-chaos-knights.html",
+      "price": 164.8,
+      "regular": 206.0,
+      "source_image": "https://clic29-hobby.fr/26390-large_default/battleforces-lance-de-traque-infernale-chaos-knights.jpg",
+      "title": "Battleforces - Lance de Traque Infernale - Chaos Knights"
     },
-    "clic29-9178": {
-      "first_seen": "2026-12-03T14:46:31+00:00",
-      "guid": "clic29-9178",
-      "link": "https://clic29-hobby.fr/rois-des-tombes/9178-chars-squelettes-rois-des-tombes-.html",
-      "percent": 20,
-      "price": 59.2,
-      "regular": 74.0,
-      "shop": "Clic29 Hobby",
-      "source_image": "https://clic29-hobby.fr/26548-large_default/chars-squelettes-rois-des-tombes-.jpg",
-      "title": "Chars Squelettes - Rois des Tombes"
+    {
+      "first_seen": "2026-12-03T15:01:23+00:00",
+      "guid": "clic29-9142",
+      "id": 9142,
+      "link": "https://clic29-hobby.fr/space-marines/9142-battleforces-force-operationnelle-indomitus-space-marines.html",
+      "price": 164.8,
+      "regular": 206.0,
+      "source_image": "https://clic29-hobby.fr/26386-large_default/battleforces-force-operationnelle-indomitus-space-marines.jpg",
+      "title": "Battleforces - Force Opérationnelle Indomitus - Space Marines"
     },
-    "clic29-9179": {
-      "first_seen": "2026-12-03T14:46:32+00:00",
-      "guid": "clic29-9179",
-      "link": "https://clic29-hobby.fr/blood-bowl/9179-equipe-des-gobelins-de-la-nuit-blood-bowl-the-eight-peaks-loonatics.html",
-      "percent": 20,
-      "price": 36.0,
-      "regular": 45.0,
-      "shop": "Clic29 Hobby",
-      "source_image": "https://clic29-hobby.fr/26494-large_default/equipe-des-gobelins-de-la-nuit-blood-bowl-the-eight-peaks-loonatics.jpg",
-      "title": "Équipe des Gobelins de la Nuit - Blood Bowl (The Eight Peaks Loonatics)"
+    {
+      "first_seen": "2026-12-03T15:01:22+00:00",
+      "guid": "clic29-9141",
+      "id": 9141,
+      "link": "https://clic29-hobby.fr/space-wolves/9141-battleforces-champions-de-fenris-space-wolves.html",
+      "price": 164.8,
+      "regular": 206.0,
+      "source_image": "https://clic29-hobby.fr/26382-large_default/battleforces-champions-de-fenris-space-wolves.jpg",
+      "title": "Battleforces - Champions de Fenris - Space Wolves"
     },
-    "clic29-9180": {
-      "first_seen": "2026-12-03T14:46:33+00:00",
-      "guid": "clic29-9180",
-      "link": "https://clic29-hobby.fr/blood-bowl/9180-ripper-bolgrot-fungus-the-loon-blood-bowl.html",
-      "percent": 20,
-      "price": 28.8,
-      "regular": 36.0,
-      "shop": "Clic29 Hobby",
-      "source_image": "https://clic29-hobby.fr/26498-large_default/ripper-bolgrot-fungus-the-loon-blood-bowl.jpg",
-      "title": "Ripper Bolgrot & Fungus The Loon - Blood Bowl"
+    {
+      "first_seen": "2026-12-03T15:01:21+00:00",
+      "guid": "clic29-9140",
+      "id": 9140,
+      "link": "https://clic29-hobby.fr/blood-angels/9140-battleforces-force-dassaut-angelus-blood-angels.html",
+      "price": 128.0,
+      "regular": 160.0,
+      "source_image": "https://clic29-hobby.fr/26378-large_default/battleforces-force-dassaut-angelus-blood-angels.jpg",
+      "title": "Battleforces - Force d’Assaut Angelus - Blood Angels"
     },
-    "clic29-9181": {
-      "first_seen": "2026-12-03T14:46:34+00:00",
-      "guid": "clic29-9181",
-      "link": "https://clic29-hobby.fr/blood-bowl/9181-set-de-des-gobelins-de-la-nuit-blood-bowl.html",
-      "percent": 5,
-      "price": 15.68,
-      "regular": 16.5,
-      "shop": "Clic29 Hobby",
-      "source_image": "https://clic29-hobby.fr/26537-large_default/set-de-des-gobelins-de-la-nuit-blood-bowl.jpg",
-      "title": "Set de dés - Gobelins de la Nuit - Blood Bowl"
+    {
+      "first_seen": "2026-12-03T15:01:20+00:00",
+      "guid": "clic29-8537",
+      "id": 8537,
+      "link": "https://clic29-hobby.fr/adeptus-custodes/8537-graviporteur-coronus-adeptus-custodes.html",
+      "price": 84.0,
+      "regular": 105.0,
+      "source_image": "https://clic29-hobby.fr/25734-large_default/graviporteur-coronus-adeptus-custodes.jpg",
+      "title": "Graviporteur Coronus - Adeptus Custodes"
     },
-    "clic29-9182": {
-      "first_seen": "2026-12-03T14:46:35+00:00",
-      "guid": "clic29-9182",
-      "link": "https://clic29-hobby.fr/blood-bowl/9182-spike-issue-23-blood-bowl-anglais.html",
-      "percent": 10,
-      "price": 11.93,
-      "regular": 13.25,
-      "shop": "Clic29 Hobby",
-      "source_image": "https://clic29-hobby.fr/26504-large_default/spike-issue-23-blood-bowl-anglais.jpg",
-      "title": "Spike! Issue 23 - Blood Bowl (Anglais)"
+    {
+      "first_seen": "2026-12-03T15:01:19+00:00",
+      "guid": "clic29-8536",
+      "id": 8536,
+      "link": "https://clic29-hobby.fr/adeptus-custodes/8536-char-antigrav-caladius-annihilator-adeptus-custodes.html",
+      "price": 64.0,
+      "regular": 80.0,
+      "source_image": "https://clic29-hobby.fr/25726-large_default/char-antigrav-caladius-annihilator-adeptus-custodes.jpg",
+      "title": "Char Antigrav Caladius Annihilator - Adeptus Custodes"
     },
-    "clic29-9183": {
-      "first_seen": "2026-12-03T14:46:36+00:00",
-      "guid": "clic29-9183",
-      "link": "https://clic29-hobby.fr/blood-bowl/9183-blood-bowl-terrain-et-fosses-double-face-gobelins-de-la-nuit.html",
-      "percent": 20,
+    {
+      "first_seen": "2026-12-03T15:01:18+00:00",
+      "guid": "clic29-8535",
+      "id": 8535,
+      "link": "https://clic29-hobby.fr/adeptus-custodes/8535-char-antigrav-caladius-adeptus-custodes.html",
+      "price": 64.0,
+      "regular": 80.0,
+      "source_image": "https://clic29-hobby.fr/25714-large_default/char-antigrav-caladius-adeptus-custodes.jpg",
+      "title": "Char Antigrav Caladius - Adeptus Custodes"
+    },
+    {
+      "first_seen": "2026-12-03T15:01:17+00:00",
+      "guid": "clic29-8529",
+      "id": 8529,
+      "link": "https://clic29-hobby.fr/adeptus-custodes/8529-sodalite-de-terminators-aquilon-adeptus-custodes.html",
+      "price": 51.2,
+      "regular": 64.0,
+      "source_image": "https://clic29-hobby.fr/25702-large_default/sodalite-de-terminators-aquilon-adeptus-custodes.jpg",
+      "title": "Sodalité De Terminators Aquilon - Adeptus Custodes"
+    },
+    {
+      "first_seen": "2026-12-03T15:01:16+00:00",
+      "guid": "clic29-8527",
+      "id": 8527,
+      "link": "https://clic29-hobby.fr/adeptus-custodes/8527-dreadnought-lourd-telemon-adeptus-custodes.html",
+      "price": 72.0,
+      "regular": 90.0,
+      "source_image": "https://clic29-hobby.fr/25694-large_default/dreadnought-lourd-telemon-adeptus-custodes.jpg",
+      "title": "Dreadnought Lourd Telemon - Adeptus Custodes"
+    },
+    {
+      "first_seen": "2026-12-03T15:01:15+00:00",
+      "guid": "clic29-8526",
+      "id": 8526,
+      "link": "https://clic29-hobby.fr/adeptus-custodes/8526-dreadnought-custodien-adeptus-custodes.html",
+      "price": 51.2,
+      "regular": 64.0,
+      "source_image": "https://clic29-hobby.fr/25779-large_default/dreadnought-custodien-adeptus-custodes.jpg",
+      "title": "Dreadnought Custodien - Adeptus Custodes"
+    },
+    {
+      "first_seen": "2026-12-03T15:01:14+00:00",
+      "guid": "clic29-8525",
+      "id": 8525,
+      "link": "https://clic29-hobby.fr/adeptus-custodes/8525-sodalite-de-motojets-gyrfalcon-adeptus-custodes.html",
+      "price": 51.2,
+      "regular": 64.0,
+      "source_image": "https://clic29-hobby.fr/25685-large_default/sodalite-de-motojets-gyrfalcon-adeptus-custodes.jpg",
+      "title": "Sodalité De Motojets Gyrfalcon - Adeptus Custodes"
+    },
+    {
+      "first_seen": "2026-12-03T15:01:13+00:00",
+      "guid": "clic29-8524",
+      "id": 8524,
+      "link": "https://clic29-hobby.fr/adeptus-custodes/8524-speeder-d-attaque-pallas-adeptus-custodes.html",
+      "price": 51.2,
+      "regular": 64.0,
+      "source_image": "https://clic29-hobby.fr/25678-large_default/speeder-d-attaque-pallas-adeptus-custodes.jpg",
+      "title": "Speeder d'Attaque Pallas - Adeptus Custodes"
+    },
+    {
+      "first_seen": "2026-12-03T15:01:12+00:00",
+      "guid": "clic29-8521",
+      "id": 8521,
+      "link": "https://clic29-hobby.fr/adeptus-custodes/8521-codex-adeptus-custodes-francais.html",
+      "price": 29.25,
+      "regular": 32.5,
+      "source_image": "https://clic29-hobby.fr/25671-large_default/codex-adeptus-custodes-francais.jpg",
+      "title": "Codex - Adeptus Custodes (Français)"
+    },
+    {
+      "first_seen": "2026-12-03T15:01:11+00:00",
+      "guid": "clic29-8507",
+      "id": 8507,
+      "link": "https://clic29-hobby.fr/space-marines/8507-champions-darmageddon-space-marines.html",
+      "price": 81.0,
+      "regular": 90.0,
+      "source_image": "https://clic29-hobby.fr/25614-large_default/champions-darmageddon-space-marines.jpg",
+      "title": "Champions d’Armageddon - Space Marines"
+    },
+    {
+      "first_seen": "2026-12-03T15:01:10+00:00",
+      "guid": "clic29-8506",
+      "id": 8506,
+      "link": "https://clic29-hobby.fr/space-marines/8506-rhino-space-marines.html",
+      "price": 40.0,
+      "regular": 50.0,
+      "source_image": "https://clic29-hobby.fr/25620-large_default/rhino-space-marines.jpg",
+      "title": "Rhino - Space Marines"
+    },
+    {
+      "first_seen": "2026-12-03T15:01:09+00:00",
+      "guid": "clic29-8505",
+      "id": 8505,
+      "link": "https://clic29-hobby.fr/space-marines/8505-kaius-konorius-ultramarines.html",
+      "price": 26.95,
+      "regular": 38.5,
+      "source_image": "https://clic29-hobby.fr/25609-large_default/kaius-konorius-ultramarines.jpg",
+      "title": "Kaius Konorius - Ultramarines"
+    },
+    {
+      "first_seen": "2026-12-03T15:01:08+00:00",
+      "guid": "clic29-8504",
+      "id": 8504,
+      "link": "https://clic29-hobby.fr/space-marines/8504-escouade-intercessor-space-marines.html",
+      "price": 41.6,
+      "regular": 52.0,
+      "source_image": "https://clic29-hobby.fr/25619-large_default/escouade-intercessor-space-marines.jpg",
+      "title": "Land Speeder - Space Marines"
+    },
+    {
+      "first_seen": "2026-12-03T15:01:07+00:00",
+      "guid": "clic29-8503",
+      "id": 8503,
+      "link": "https://clic29-hobby.fr/space-marines/8503-escouade-intercessor-space-marines.html",
+      "price": 42.4,
+      "regular": 53.0,
+      "source_image": "https://clic29-hobby.fr/25602-large_default/escouade-intercessor-space-marines.jpg",
+      "title": "Escouade Intercessor - Space Marines"
+    },
+    {
+      "first_seen": "2026-12-03T15:01:06+00:00",
+      "guid": "clic29-8502",
+      "id": 8502,
+      "link": "https://clic29-hobby.fr/space-marines/8502-escouade-eradicator-a-bolters-lourds-space-marines.html",
+      "price": 40.8,
+      "regular": 51.0,
+      "source_image": "https://clic29-hobby.fr/25618-large_default/escouade-eradicator-a-bolters-lourds-space-marines.jpg",
+      "title": "Escouade Eradicator À Bolters Lourds - Space Marines"
+    },
+    {
+      "first_seen": "2026-12-03T15:01:05+00:00",
+      "guid": "clic29-8501",
+      "id": 8501,
+      "link": "https://clic29-hobby.fr/space-marines/8501-escouade-de-veterans-vanguards-a-reacteurs-dorsaux-space-marines.html",
+      "price": 42.4,
+      "regular": 53.0,
+      "source_image": "https://clic29-hobby.fr/25594-large_default/escouade-de-veterans-vanguards-a-reacteurs-dorsaux-space-marines.jpg",
+      "title": "Escouade de Vétérans Vanguards à Réacteurs Dorsaux - Space Marines"
+    },
+    {
+      "first_seen": "2026-12-03T15:01:04+00:00",
+      "guid": "clic29-8500",
+      "id": 8500,
+      "link": "https://clic29-hobby.fr/space-marines/8500-capitaine-a-moto-space-marines.html",
       "price": 38.0,
       "regular": 47.5,
-      "shop": "Clic29 Hobby",
-      "source_image": "https://clic29-hobby.fr/26539-large_default/blood-bowl-terrain-et-fosses-double-face-gobelins-de-la-nuit.jpg",
-      "title": "Blood Bowl - Terrain et Fosses Double Face - Gobelins de la Nuit"
+      "source_image": "https://clic29-hobby.fr/25590-large_default/capitaine-a-moto-space-marines.jpg",
+      "title": "Capitaine à Moto - Space Marines"
     },
-    "clic29-9186": {
-      "first_seen": "2026-12-03T14:46:37+00:00",
-      "guid": "clic29-9186",
-      "link": "https://clic29-hobby.fr/regles-et-supplements-40k/9186-try-warhammer-2026-francais.html",
-      "percent": 10,
-      "price": 4.5,
-      "regular": 5.0,
-      "shop": "Clic29 Hobby",
-      "source_image": "https://clic29-hobby.fr/26533-large_default/try-warhammer-2026-francais.jpg",
-      "title": "Try Warhammer 2026 (Français)"
+    {
+      "first_seen": "2026-12-03T15:01:03+00:00",
+      "guid": "clic29-8499",
+      "id": 8499,
+      "link": "https://clic29-hobby.fr/space-marines/8499-escouade-outrider-space-marines.html",
+      "price": 43.2,
+      "regular": 54.0,
+      "source_image": "https://clic29-hobby.fr/25586-large_default/escouade-outrider-space-marines.jpg",
+      "title": "Escouade Outrider - Space Marines"
     },
-    "clic29-9204": {
-      "first_seen": "2026-12-03T14:46:38+00:00",
-      "guid": "clic29-9204",
-      "link": "https://clic29-hobby.fr/seraphon/9204-set-de-des-seraphon-dice-set.html",
-      "percent": 10,
+    {
+      "first_seen": "2026-12-03T15:01:02+00:00",
+      "guid": "clic29-8498",
+      "id": 8498,
+      "link": "https://clic29-hobby.fr/space-marines/8498-set-de-des-space-marines-dice-set.html",
       "price": 23.4,
       "regular": 26.0,
-      "shop": "Clic29 Hobby",
-      "source_image": "https://clic29-hobby.fr/26593-large_default/set-de-des-seraphon-dice-set.jpg",
-      "title": "Set de Dés - Seraphon (Dice Set)"
+      "source_image": "https://clic29-hobby.fr/25617-large_default/set-de-des-space-marines-dice-set.jpg",
+      "title": "Set de Dés - Space Marines (Dice Set)"
     },
-    "clic29-9205": {
-      "first_seen": "2026-12-03T14:46:39+00:00",
-      "guid": "clic29-9205",
-      "link": "https://clic29-hobby.fr/seraphon/9205-battletome-seraphon-francais.html",
-      "percent": 10,
-      "price": 45.9,
-      "regular": 51.0,
-      "shop": "Clic29 Hobby",
-      "source_image": "https://clic29-hobby.fr/26589-large_default/battletome-seraphon-francais.jpg",
-      "title": "Battletome - Seraphon (Français)"
-    },
-    "clic29-9206": {
-      "first_seen": "2026-12-03T14:46:40+00:00",
-      "guid": "clic29-9206",
-      "link": "https://clic29-hobby.fr/seraphon/9206-cartes-de-chartes-seraphon-francais.html",
-      "percent": 10,
+    {
+      "first_seen": "2026-12-03T15:01:01+00:00",
+      "guid": "clic29-8497",
+      "id": 8497,
+      "link": "https://clic29-hobby.fr/space-marines/8497-pack-de-commandement-space-marines-francais.html",
       "price": 26.1,
       "regular": 29.0,
-      "shop": "Clic29 Hobby",
-      "source_image": "https://clic29-hobby.fr/26598-large_default/cartes-de-chartes-seraphon-francais.jpg",
-      "title": "Cartes de Chartes - Seraphon (Français)"
+      "source_image": "https://clic29-hobby.fr/25655-large_default/pack-de-commandement-space-marines-francais.jpg",
+      "title": "Pack De Commandement - Space Marines (Français)"
     },
-    "clic29-9207": {
-      "first_seen": "2026-12-03T14:46:41+00:00",
-      "guid": "clic29-9207",
-      "link": "https://clic29-hobby.fr/regles-et-supplements-aos/9207-age-of-sigmar-pour-la-gloire-les-pics-de-grymm-francais.html",
-      "percent": 10,
-      "price": 45.9,
-      "regular": 51.0,
-      "shop": "Clic29 Hobby",
-      "source_image": "https://clic29-hobby.fr/26590-large_default/age-of-sigmar-pour-la-gloire-les-pics-de-grymm-francais.jpg",
-      "title": "Age of Sigmar - Pour la Gloire - Les Pics de Grymm (Français)"
+    {
+      "first_seen": "2026-12-03T15:01:00+00:00",
+      "guid": "clic29-8496",
+      "id": 8496,
+      "link": "https://clic29-hobby.fr/space-marines/8496-codex-space-marines-francais.html",
+      "price": 29.25,
+      "regular": 32.5,
+      "source_image": "https://clic29-hobby.fr/25576-large_default/codex-space-marines-francais.jpg",
+      "title": "Codex - Space Marines (Français)"
     },
-    "clic29-9208": {
-      "first_seen": "2026-12-03T14:46:42+00:00",
-      "guid": "clic29-9208",
-      "link": "https://clic29-hobby.fr/seraphon/9208-fer-de-lance-griffes-de-tepok-seraphon.html",
-      "percent": 20,
-      "price": 100.0,
-      "regular": 125.0,
-      "shop": "Clic29 Hobby",
-      "source_image": "https://clic29-hobby.fr/26596-large_default/fer-de-lance-griffes-de-tepok-seraphon.jpg",
-      "title": "Fer de Lance - Griffes De Tepok - Seraphon"
+    {
+      "first_seen": "2026-12-03T15:00:59+00:00",
+      "guid": "clic29-8445",
+      "id": 8445,
+      "link": "https://clic29-hobby.fr/t-au-empire/8445-les-lances-jumelles-t-au-empire.html",
+      "price": 72.0,
+      "regular": 90.0,
+      "source_image": "https://clic29-hobby.fr/25411-large_default/les-lances-jumelles-t-au-empire.jpg",
+      "title": "Les Lances Jumelles - T'au Empire"
     },
-    "clic29-9209": {
-      "first_seen": "2026-12-03T14:46:43+00:00",
-      "guid": "clic29-9209",
-      "link": "https://clic29-hobby.fr/seraphon/9209-regiment-de-renom-les-cornes-de-quetzl-seraphon.html",
-      "percent": 20,
-      "price": 66.4,
-      "regular": 83.0,
-      "shop": "Clic29 Hobby",
-      "source_image": "https://clic29-hobby.fr/26595-large_default/regiment-de-renom-les-cornes-de-quetzl-seraphon.jpg",
-      "title": "Régiment de Renom - Les Cornes De Quetzl - Seraphon"
-    },
-    "clic29-9210": {
-      "first_seen": "2026-12-03T14:46:44+00:00",
-      "guid": "clic29-9210",
-      "link": "https://clic29-hobby.fr/seraphon/9210-tetaxi-le-beni-seraphon.html",
-      "percent": 20,
-      "price": 59.2,
-      "regular": 74.0,
-      "shop": "Clic29 Hobby",
-      "source_image": "https://clic29-hobby.fr/26594-large_default/tetaxi-le-beni-seraphon.jpg",
-      "title": "Tetaxi Le Béni - Seraphon"
-    },
-    "clic29-9211": {
-      "first_seen": "2026-12-03T14:46:45+00:00",
-      "guid": "clic29-9211",
-      "link": "https://clic29-hobby.fr/seraphon/9211-meute-sang-solaire-seraphon.html",
-      "percent": 10,
-      "price": 32.4,
-      "regular": 36.0,
-      "shop": "Clic29 Hobby",
-      "source_image": "https://clic29-hobby.fr/26579-large_default/meute-sang-solaire-seraphon.jpg",
-      "title": "Meute Sang-solaire - Seraphon"
+    {
+      "first_seen": "2026-12-03T15:00:58+00:00",
+      "guid": "clic29-8414",
+      "id": 8414,
+      "link": "https://clic29-hobby.fr/orks/8414-ekipe-de-kommandement-orks.html",
+      "price": 72.0,
+      "regular": 80.0,
+      "source_image": "https://clic29-hobby.fr/25269-large_default/ekipe-de-kommandement-orks.jpg",
+      "title": "Ékipe de Kommandement - Orks"
     }
-  },
-  "last_run": "2026-12-03"
+  ],
+  "last_run": "2026-12-03",
+  "version": 2
 }
