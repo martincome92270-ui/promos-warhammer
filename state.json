@@ -29,9 +29,31 @@
     "clic29-9143": "2026-12-03T15:01:24+00:00",
     "clic29-9144": "2026-12-03T15:01:25+00:00",
     "clic29-9145": "2026-12-03T15:01:26+00:00",
-    "clic29-9146": "2026-12-03T15:01:27+00:00"
+    "clic29-9146": "2026-12-03T15:01:27+00:00",
+    "clic29-9221": "2026-12-05T15:44:51+00:00",
+    "clic29-9222": "2026-12-05T15:44:52+00:00"
   },
   "items": [
+    {
+      "first_seen": "2026-12-05T15:44:52+00:00",
+      "guid": "clic29-9222",
+      "id": 9222,
+      "link": "https://clic29-hobby.fr/kill-team/9222-la-terreur-rouge-kill-team.html",
+      "price": 48.0,
+      "regular": 60.0,
+      "source_image": "https://clic29-hobby.fr/26619-large_default/la-terreur-rouge-kill-team.jpg",
+      "title": "La Terreur Rouge - Kill Team"
+    },
+    {
+      "first_seen": "2026-12-05T15:44:51+00:00",
+      "guid": "clic29-9221",
+      "id": 9221,
+      "link": "https://clic29-hobby.fr/kill-team/9221-maitres-dragons-exodites-kill-team.html",
+      "price": 51.2,
+      "regular": 64.0,
+      "source_image": "https://clic29-hobby.fr/26618-large_default/maitres-dragons-exodites-kill-team.jpg",
+      "title": "Maîtres Dragons Exodites - Kill Team"
+    },
     {
       "first_seen": "2026-12-03T15:01:27+00:00",
       "guid": "clic29-9146",
@@ -311,28 +333,8 @@
       "regular": 32.5,
       "source_image": "https://clic29-hobby.fr/25576-large_default/codex-space-marines-francais.jpg",
       "title": "Codex - Space Marines (Français)"
-    },
-    {
-      "first_seen": "2026-12-03T15:00:59+00:00",
-      "guid": "clic29-8445",
-      "id": 8445,
-      "link": "https://clic29-hobby.fr/t-au-empire/8445-les-lances-jumelles-t-au-empire.html",
-      "price": 72.0,
-      "regular": 90.0,
-      "source_image": "https://clic29-hobby.fr/25411-large_default/les-lances-jumelles-t-au-empire.jpg",
-      "title": "Les Lances Jumelles - T'au Empire"
-    },
-    {
-      "first_seen": "2026-12-03T15:00:58+00:00",
-      "guid": "clic29-8414",
-      "id": 8414,
-      "link": "https://clic29-hobby.fr/orks/8414-ekipe-de-kommandement-orks.html",
-      "price": 72.0,
-      "regular": 80.0,
-      "source_image": "https://clic29-hobby.fr/25269-large_default/ekipe-de-kommandement-orks.jpg",
-      "title": "Ékipe de Kommandement - Orks"
     }
   ],
-  "last_run": "2026-12-04",
+  "last_run": "2026-12-05",
   "version": 2
 }
